@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="OpenBCI/OpenBCI.vcxproj" Id="a2d3fea9-384b-44ff-9475-0f5c811b3ab5" />
+</Solution>
